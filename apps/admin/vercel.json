@@ -1,0 +1,11 @@
+{
+    "rewrites": [
+        {
+            "source": "/(.*)",
+            "destination": "/index.html"
+        }
+    ],
+    "git": {
+        "ignoreCommand": "bunx turbo-ignore"
+    }
+}

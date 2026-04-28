@@ -1,0 +1,13 @@
+node_modules
+.turbo
+.env.local
+.env.production
+.env
+dist
+.history
+.vscode
+**/service-account.json
+apps/api/.env.preview
+apps/farmer/.env.preview
+
+!*.env.copy

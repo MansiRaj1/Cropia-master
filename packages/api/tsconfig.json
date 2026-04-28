@@ -1,0 +1,23 @@
+{
+  "extends": "@repo/typescript-config/react-library.json",
+  "compilerOptions": {
+    "baseUrl": ".",
+    "paths": {
+      "@/utils/*": [
+        "src/utils/*"
+      ],
+      "@/auth": [
+        "src/auth.ts"
+      ]
+    },
+    "declaration": true,
+    // "emitDeclarationOnly": true,
+    "outDir": "./dist",
+    "rootDir": ".",
+    "target": "ES2022",
+    "downlevelIteration": true
+  },
+  "exclude": [
+    "dist"
+  ]
+}
